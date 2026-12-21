@@ -1,0 +1,1 @@
+{"items":[{"id":"welcome","title":"Welcome","mandatory":false,"relevant":false},{"id":"flow","title":"Flow Designer deployment","mandatory":false,"relevant":true},{"id":"cmdb","title":"CMDB quality checks","mandatory":false,"relevant":true},{"id":"patch","title":"Mandatory upgrade advisory","mandatory":true,"relevant":true}],"order":["flow","cmdb","welcome","patch"]}

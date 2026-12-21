@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_lp_replay",
+  "scopeId": "75208d897cae4dbe87f94d62ad086f3c",
+  "name": "Editorial Replay",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
