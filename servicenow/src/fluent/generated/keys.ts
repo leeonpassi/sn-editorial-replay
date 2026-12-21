@@ -5,13 +5,33 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    assistant: {
+                        table: 'sn_aia_agent'
+                        id: 'c086cb0c16bc45ddb1721298bc366469'
+                    }
+                    'assistant-access': {
+                        table: 'sys_security_acl'
+                        id: '365da029116343ebad9a686253dc79c3'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: 'a2be99e923de47bc8e9c0d5f65e3e2b0'
                     }
+                    decide: {
+                        table: 'sys_ws_operation'
+                        id: 'edcb7016f8044664b1abb948bc5ce9b5'
+                    }
+                    'decision-api': {
+                        table: 'sys_ws_definition'
+                        id: 'fbb4a08b4f10456395780a6bb2f11b72'
+                    }
                     dispatch: {
                         table: 'sys_script'
                         id: '801d6a948d974d828e21e46638d2232d'
+                    }
+                    engine: {
+                        table: 'sys_script_include'
+                        id: 'cdb1d0fc4c30440bba923f351498e156'
                     }
                     gateway: {
                         table: 'sys_rest_message'
@@ -20,6 +40,10 @@ declare global {
                     initialize: {
                         table: 'sys_script'
                         id: '1e12939f6d0b481a8c1e4936e10ca870'
+                    }
+                    invoke: {
+                        table: 'sys_security_acl'
+                        id: '55a5ab099f6d4ae0820786522455a925'
                     }
                     launch: {
                         table: 'sys_app_module'
@@ -53,22 +77,106 @@ declare global {
                         table: 'sys_security_acl'
                         id: '94b7f5998f3d490994ae3adfc189355b'
                     }
+                    protocol: {
+                        table: 'sys_ws_operation'
+                        id: '2d57ffaf2d074c34800c8f9deffe1eae'
+                    }
+                    'review-create': {
+                        table: 'sys_security_acl'
+                        id: 'd5cf8acbaa2347739709078e3bc66481'
+                    }
+                    'review-delete': {
+                        table: 'sys_security_acl'
+                        id: 'b8df1bf18a6b4259849c20f3913aa8c3'
+                    }
+                    'review-read': {
+                        table: 'sys_security_acl'
+                        id: '4fcb75a0c8d74b0aab1b680f79ebdb98'
+                    }
+                    'review-write': {
+                        table: 'sys_security_acl'
+                        id: 'ac781530575d440ba4baee72f9430f69'
+                    }
+                    'run-create': {
+                        table: 'sys_security_acl'
+                        id: 'f546c7036e7144ee9ab2645b5eaead40'
+                    }
+                    'run-delete': {
+                        table: 'sys_security_acl'
+                        id: '0e4e96debfbe4a229c92a80a9e434b66'
+                    }
+                    'run-read': {
+                        table: 'sys_security_acl'
+                        id: '92ed75cde562448eaa9467664236cddd'
+                    }
+                    'run-write': {
+                        table: 'sys_security_acl'
+                        id: '8534d9d0ff1849c482d208cd56270893'
+                    }
+                    src_server_agent_server_js: {
+                        table: 'sys_module'
+                        id: 'e0d2abe6e10f4c0eaf253891eff90277'
+                    }
                     src_server_dispatch_server_js: {
                         table: 'sys_module'
                         id: 'c5e366445f7240fa83dfa542660b4147'
+                    }
+                    src_server_engine_server_js: {
+                        table: 'sys_module'
+                        id: 'ee8c248bab2f4939a8bf999acde265ec'
+                    }
+                    src_server_mcp_server_js: {
+                        table: 'sys_module'
+                        id: '52583acc94454bc4bf9badbeb400ea7b'
+                    }
+                    src_server_run_server_js: {
+                        table: 'sys_module'
+                        id: '2be3f86a7deb46e4930154799c7de4b0'
                     }
                     submit: {
                         table: 'sys_security_acl'
                         id: 'e6942842a4864d19a9b748a62e3e3d8d'
                     }
+                    workflow: {
+                        table: 'sn_aia_usecase'
+                        id: 'e3a2e02cc164400fbae2fd78948f17fc'
+                    }
+                    'workflow-access': {
+                        table: 'sys_security_acl'
+                        id: '60e952702aef4dffb76867c6914208f7'
+                    }
                 }
                 composite: [
+                    {
+                        table: 'sys_dictionary'
+                        id: '0023ed293c1d4bfc9e99d35e67f6f52b'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'NULL'
+                        }
+                    },
                     {
                         table: 'sys_dictionary'
                         id: '0486161050414b63b07f9f0e4eef76d6'
                         key: {
                             name: 'x_snc_lp_replay_request'
                             element: 'stage'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_agent_tool_m2m'
+                        id: '0994460627e0457a80fe020c7df18aea'
+                        key: {
+                            agent: 'c086cb0c16bc45ddb1721298bc366469'
+                            tool: '56e002aeb1394f3cac71128f0f73de7c'
+                            name: 'x_snc_lp_replay_evaluate'
+                        }
+                    },
+                    {
+                        table: 'sys_agent_access_role_configuration'
+                        id: '0afe79fbb48c42c3b9073af7a70a629e'
+                        key: {
+                            agent: 'c086cb0c16bc45ddb1721298bc366469'
                         }
                     },
                     {
@@ -133,6 +241,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '47f48045dc794d299be1d952617638e7'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '49ac22c0e1f8456a8dd227e5dc2d4c54'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'verdict'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '4db916d5bfc0455aa2635e8b3ca7aa2e'
                         key: {
@@ -145,6 +271,20 @@ declare global {
                         id: '4e1b14ff82de4ee493371ef20ea9c124'
                         key: {
                             endpoint: 'x_snc_lp_replay_workbench.do'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_tool'
+                        id: '56e002aeb1394f3cac71128f0f73de7c'
+                        key: {
+                            name: 'x_snc_lp_replay_evaluate'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_usecase_config_override'
+                        id: '5b70b242b63b47469d2e423b74a481ef'
+                        key: {
+                            usecase_configuration: 'e3a2e02cc164400fbae2fd78948f17fc'
                         }
                     },
                     {
@@ -164,6 +304,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_aia_version'
+                        id: '64f6c7c20d9f4ef1824da46882e8f7ff'
+                        key: {
+                            target_id: 'c086cb0c16bc45ddb1721298bc366469'
+                            version_name: 'Evidence policy'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '67ae89aa5db54a25b15575bd3e02df84'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '69464bf75aae4024b4beeb5ed67ad2e9'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'snapshot'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '6f0a6673be96473ba2e32c462008c13c'
                         key: {
@@ -177,6 +340,48 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '74735a2dd45148b78f3e0e8b96172930'
+                        key: {
+                            sys_security_acl: '55a5ab099f6d4ae0820786522455a925'
+                            sys_user_role: {
+                                id: '5cc0045f6584455591d8abbf0c54b771'
+                                key: {
+                                    name: 'x_snc_lp_replay.requester'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '7e5ec257dd844339af5c5e8385f97e96'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'owner_id'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '7efc95f03a3140519f59308d0717bb6b'
+                        key: {
+                            sys_security_acl: '60e952702aef4dffb76867c6914208f7'
+                            sys_user_role: {
+                                id: '5cc0045f6584455591d8abbf0c54b771'
+                                key: {
+                                    name: 'x_snc_lp_replay.requester'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '7f839b32dd494816ae8ba2aa5544d5b7'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'run_id'
+                        }
+                    },
+                    {
                         table: 'sn_glider_source_artifact_m2m'
                         id: '803d1d6647c846c68648274212f56a02'
                         key: {
@@ -185,10 +390,80 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '829318e7283f4a1e9d188ecc7c2b571e'
+                        key: {
+                            sys_security_acl: '365da029116343ebad9a686253dc79c3'
+                            sys_user_role: {
+                                id: '5cc0045f6584455591d8abbf0c54b771'
+                                key: {
+                                    name: 'x_snc_lp_replay.requester'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ux_lib_asset'
                         id: '897cf3acfd7c4fcc9de386e0ba16a87c'
                         key: {
                             name: 'x_snc_lp_replay/vendor-react-dom--37d902c4'
+                        }
+                    },
+                    {
+                        table: 'sys_agent_access_role_configuration'
+                        id: '8b0c3d071abb4d0688534bb77adb91bc'
+                        key: {
+                            agent: 'e3a2e02cc164400fbae2fd78948f17fc'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_version'
+                        id: '8c628cbf981c41e7843a30f5aa93c8b7'
+                        key: {
+                            target_id: 'e3a2e02cc164400fbae2fd78948f17fc'
+                            version_name: 'Read-only analysis'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '8eb3c1a1f6ca4baba65eae66ee994797'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '96aa64aae6414fe8ae89726d20d7ac01'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '98277a88a348445583d682759bf1ed36'
+                        key: {
+                            sys_security_acl: '55a5ab099f6d4ae0820786522455a925'
+                            sys_user_role: {
+                                id: 'f97f8161e1cb4cb89c83200da64dfa4e'
+                                key: {
+                                    name: 'x_snc_lp_replay.reviewer'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sn_aia_team'
+                        id: '98a1e5f016874f6abe0c2c680ce98e05'
+                        key: {
+                            name: 'Editorial Replay Reviewers'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '9c3a40fb14114aaa931d68948b5683aa'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
                         }
                     },
                     {
@@ -200,10 +475,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'a0f7e25dad35449caf1e610d7dce3e9e'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'snapshot'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_ux_lib_asset'
                         id: 'a191f074148d4680927f5f74e1cf44b0'
                         key: {
                             name: 'x_snc_lp_replay/vendor-react-dom--37d902c4.js.map'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'a8d94bc0cd534cf2906802b5a4749e03'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'verdict'
                         }
                     },
                     {
@@ -217,6 +509,15 @@ declare global {
                                     name: 'x_snc_lp_replay.requester'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'b837ac2e0e60485fb8cd83687d2670f7'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'owner_id'
+                            language: 'en'
                         }
                     },
                     {
@@ -237,11 +538,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'bc5ba1e801e949059a80eb5a242996f4'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'result_json'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c17bd856e4e9489d95a95530a9d78d2b'
                         key: {
                             name: 'x_snc_lp_replay_request'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: 'c235477d137c4638abf9b93aed2428e6'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
                         }
                     },
                     {
@@ -267,6 +584,61 @@ declare global {
                         key: {
                             name: 'x_snc_lp_replay_request'
                             element: 'trace_id'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c6383089ae644da7a02ad6da8eecf500'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'run_id'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'ccdf079d964f4753a0f765d596d10f1d'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'reviewer_id'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'cf1870dc6d3d466d93342b7225834dd6'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'result_json'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_agent_config'
+                        id: 'd2ecda6691ff496c9d959e68d5795e3b'
+                        key: {
+                            agent: 'c086cb0c16bc45ddb1721298bc366469'
+                        }
+                    },
+                    {
+                        table: 'sn_aia_team_member'
+                        id: 'de2fd05642974d5e96f09b6d645c72ff'
+                        key: {
+                            agent: 'c086cb0c16bc45ddb1721298bc366469'
+                            team: {
+                                id: '98a1e5f016874f6abe0c2c680ce98e05'
+                                key: {
+                                    name: 'Editorial Replay Reviewers'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'e0e7cade9c6f4a75bd4d5e2cd92a10f7'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'key_id'
+                            language: 'en'
                         }
                     },
                     {
@@ -296,6 +668,38 @@ declare global {
                         key: {
                             application_file: '897cf3acfd7c4fcc9de386e0ba16a87c'
                             source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'ec8228889a494cd5b2d54a8d7eca0433'
+                        key: {
+                            name: 'x_snc_lp_replay_review'
+                            element: 'reviewer_id'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'f1046c67328e4546a236d6f1af9d9154'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'f6fb2b77872c49ad931681775a01d05b'
+                        key: {
+                            name: 'x_snc_lp_replay_run'
+                            element: 'key_id'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: 'f97f8161e1cb4cb89c83200da64dfa4e'
+                        key: {
+                            name: 'x_snc_lp_replay.reviewer'
                         }
                     },
                 ]

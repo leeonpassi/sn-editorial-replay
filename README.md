@@ -4,6 +4,12 @@
 
 Compare editorial rankings, protect mandatory advisories and reconstruct decisions from immutable input snapshots.
 
+## Instance integrations
+
+[Integration guide](INTEGRATIONS.md) · [Instance test](instance_test.py) · [Fluent agent and workflow](servicenow/src/fluent/workflow.now.ts)
+
+The **Editorial Replay Verification** workflow delegates to a read-only AI Agent Studio script tool. Authenticated MCP clients can invoke the scoped evaluator at `/api/x_snc_lp_replay/decisions/mcp`. The optional Workflow Data Fabric adapter requires a steward-approved projection. No external warehouse, customer data or secret is packaged.
+
 ## Try the decision
 
 Open `/x_snc_lp_replay_workbench.do` on your installed instance. The React page evaluates synthetic inputs locally and keeps ten results in memory. It never approves a run. Use [the sample](sample.json) in the workbench or API.
@@ -27,7 +33,7 @@ flowchart LR
   H --> J[Local outbox]
 ```
 
-The browser is a preview. The authoritative evaluator runs in the container. Read [policy](policy.mjs), [ledger and API](service.mjs), [Fluent records](servicenow/src/fluent/workflow.now.ts) and [operations](OPERATIONS.md). The SDK adapter derives from [Change Review](https://github.com/leeonpassi/sn-change-review).
+The preview runs locally. Save simulation executes the scoped server policy and persists an instance snapshot. The standalone container has a separate ledger. Read [policy](policy.mjs), [ledger and API](service.mjs), [Fluent records](servicenow/src/fluent/workflow.now.ts) and [operations](OPERATIONS.md). The SDK adapter derives from [Change Review](https://github.com/leeonpassi/sn-change-review).
 
 ## Local verification
 
