@@ -16,7 +16,11 @@ The **Editorial Replay Verification** workflow delegates to a read-only AI Agent
 
 Open `/x_snc_lp_replay_workbench.do` on your installed instance. The React page evaluates synthetic inputs locally and keeps ten results in memory. It never approves a run. Use [the sample](sample.json) in the workbench or API.
 
-The fixture places a mandatory patch fourth. Evaluate to pin it first, then duplicate an ID in order to trigger fallback. Change the relevance labels to see whether the top three regress. A batch with more than three mandatory sources is held.
+### Try the workbench
+
+Start with **Buried advisory**. The upgrade advisory moves from fourth to first, displacing Welcome. Select **Lower relevance** and move Welcome down two positions to recover the original relevance score. **Too many required** shows why four mandatory stories cannot fit into three slots.
+
+The recommendation updates immediately. Use **Recent comparisons** to revisit an input or **Advanced** to apply custom JSON. **Save simulation** creates a separate ServiceNow snapshot. It never executes the proposed business action.
 
 This lab adapts the local [YouTube editor](https://github.com/leeonpassi/sn-youtube-newsletter) and [Daily Brief](https://github.com/leeonpassi/sn-daily-brief) ranking patterns. Optional command `node rank.mjs sample.json` sends titles to local Ollama and emits a candidate JSON batch. Paste it into the workbench. The minimum fixture is one labeled source, the maximum is twelve. The 30 test rotations exercise invariants on one fixture, not independently labeled quality data. Editorial flags and labels need a trusted upstream owner.
 
