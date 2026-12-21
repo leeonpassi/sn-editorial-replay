@@ -49,6 +49,10 @@ declare global {
                         table: 'sys_module'
                         id: '1835c7ebdc52404990f11702c06e3dba'
                     }
+                    'page-access': {
+                        table: 'sys_security_acl'
+                        id: '94b7f5998f3d490994ae3adfc189355b'
+                    }
                     src_server_dispatch_server_js: {
                         table: 'sys_module'
                         id: 'c5e366445f7240fa83dfa542660b4147'
@@ -100,10 +104,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact'
+                        id: '2d62d8bb02c94131bcf6ca6b03d30e37'
+                        key: {
+                            name: 'x_snc_lp_replay_workbench.do - BYOUI Files'
+                        }
+                    },
+                    {
                         table: 'sys_ux_lib_asset'
                         id: '3c0fbbc826044ba395527fb127bbc72a'
                         key: {
                             name: 'x_snc_lp_replay/main'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: '3e00b10ca8044a668624ac76bcf37d8b'
+                        key: {
+                            application_file: '474743522815442ba3efe6c71c214a82'
+                            source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
                         }
                     },
                     {
@@ -142,6 +161,27 @@ declare global {
                             name: 'x_snc_lp_replay_request'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '6f0a6673be96473ba2e32c462008c13c'
+                        key: {
+                            sys_security_acl: '94b7f5998f3d490994ae3adfc189355b'
+                            sys_user_role: {
+                                id: '5cc0045f6584455591d8abbf0c54b771'
+                                key: {
+                                    name: 'x_snc_lp_replay.requester'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: '803d1d6647c846c68648274212f56a02'
+                        key: {
+                            application_file: '4e1b14ff82de4ee493371ef20ea9c124'
+                            source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
                         }
                     },
                     {
@@ -189,6 +229,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'bbe4748c4caf431384f23746067d9868'
+                        key: {
+                            application_file: '3c0fbbc826044ba395527fb127bbc72a'
+                            source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c17bd856e4e9489d95a95530a9d78d2b'
                         key: {
@@ -203,6 +251,14 @@ declare global {
                             name: 'x_snc_lp_replay_request'
                             element: 'payload'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'c361e884fee3402181e9be054055e00c'
+                        key: {
+                            application_file: 'a191f074148d4680927f5f74e1cf44b0'
+                            source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
                         }
                     },
                     {
@@ -232,6 +288,14 @@ declare global {
                                     name: 'x_snc_lp_replay.requester'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'e88d2731c501429d8c5f632da39851c2'
+                        key: {
+                            application_file: '897cf3acfd7c4fcc9de386e0ba16a87c'
+                            source_artifact: '2d62d8bb02c94131bcf6ca6b03d30e37'
                         }
                     },
                 ]
