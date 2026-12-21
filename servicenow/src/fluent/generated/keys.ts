@@ -25,6 +25,10 @@ declare global {
                         table: 'sys_ws_definition'
                         id: 'fbb4a08b4f10456395780a6bb2f11b72'
                     }
+                    'decision-lookup': {
+                        table: 'sys_script_include'
+                        id: '9aeaab87fe2f4d7e96d40f74086fba4e'
+                    }
                     dispatch: {
                         table: 'sys_script'
                         id: '801d6a948d974d828e21e46638d2232d'
@@ -52,6 +56,10 @@ declare global {
                     list: {
                         table: 'sys_app_module'
                         id: '6e7fb318e86f426b9cead48afe620a14'
+                    }
+                    lookup: {
+                        table: 'sys_ws_operation'
+                        id: '4ab72111803d426890adad367daff327'
                     }
                     menu: {
                         table: 'sys_app_application'
@@ -117,6 +125,10 @@ declare global {
                         table: 'sys_module'
                         id: 'e0d2abe6e10f4c0eaf253891eff90277'
                     }
+                    src_server_DecisionLookup_server_js: {
+                        table: 'sys_module'
+                        id: 'fe4c4ef413ed4dc8ad353e5f00c5d017'
+                    }
                     src_server_dispatch_server_js: {
                         table: 'sys_module'
                         id: 'c5e366445f7240fa83dfa542660b4147'
@@ -124,6 +136,10 @@ declare global {
                     src_server_engine_server_js: {
                         table: 'sys_module'
                         id: 'ee8c248bab2f4939a8bf999acde265ec'
+                    }
+                    src_server_lookup_server_js: {
+                        table: 'sys_module'
+                        id: 'e6dfa1e3ecaf4343b9e0ca310e8af912'
                     }
                     src_server_mcp_server_js: {
                         table: 'sys_module'

@@ -6,6 +6,8 @@ Compare editorial rankings, protect mandatory advisories and reconstruct decisio
 
 ## Instance integrations
 
+**Version 0.2.1** adds a [native MCP Server Console registration](INTEGRATIONS.md#native-mcp-server-console) for owner-only decision lookups. The scoped ZIP and the instance registration are separate deployment steps. OAuth client validation remains open.
+
 [Integration guide](INTEGRATIONS.md) · [Instance test](instance_test.py) · [Fluent agent and workflow](servicenow/src/fluent/workflow.now.ts)
 
 The **Editorial Replay Verification** workflow delegates to a read-only AI Agent Studio script tool. Authenticated MCP clients can invoke the scoped evaluator at `/api/x_snc_lp_replay/decisions/mcp`. The optional Workflow Data Fabric adapter requires a steward-approved projection. No external warehouse, customer data or secret is packaged.
