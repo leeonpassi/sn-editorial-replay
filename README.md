@@ -1,3 +1,13 @@
+# Editorial Replay Live
+
+Review a revised publication order against active articles and required notices.
+
+**[Download ServiceNow update set](https://github.com/leeonpassi/sn-editorial-replay/releases/download/live-v1.0.0/x_snc_wf_replay.xml)** · [Installation and workflow guide](live/README.md) · [Source](live/)
+
+Import the XML in a development instance, preview and commit, then open **Editorial Replay → Live workspace**. The scoped app runs on ServiceNow and saves review outcomes. The earlier project below is separate and is not required for this release.
+
+---
+
 # Editorial Replay
 
 [![Verify](https://github.com/leeonpassi/sn-editorial-replay/actions/workflows/check.yml/badge.svg)](https://github.com/leeonpassi/sn-editorial-replay/actions/workflows/check.yml)
